@@ -1,2 +1,0 @@
-[Requirements Elicitation](chrome-extension://difoiogjjojoaoomphldepapgpbgkhkb/RequirementsElicitation)
-└─ [Industry Meeting Preparation](chrome-extension://difoiogjjojoaoomphldepapgpbgkhkb/RequirementsElicitation/IndustryMeetingPreparation)
