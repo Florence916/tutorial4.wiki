@@ -1,1 +1,0 @@
-[Industry Meeting Preparation](chrome-extension://difoiogjjojoaoomphldepapgpbgkhkb/RequirementsElicitation/IndustryMeetingPreparation)
